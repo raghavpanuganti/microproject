@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Travel Booking</title>
+    <link rel="stylesheet" href="newstyle.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial;
+    color: #222;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+    color: black;
+}
+
+
+.home img {
+
+    transition: all 0.3s ease;
+}
+
+.home img {
+    transform: scale(1.1);
+}
+
+.topbar {
+    position: sticky;
+    top: 0;
+    height: 60px;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    z-index: 1000;
+}
+
+.topbar .hi {
+    margin-left: 220px;
+    margin-right: 318px;
+    font-size: 32px;
+    color: white;
+    font-family: Georgia;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+
+.topbar .hi:hover {
+    transform: scale(1.1);
+    letter-spacing: 2px;
+
+}
+
+
+.home {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px;
+    border-radius: 12px;
+    margin-right: 20px;
+}
+
+.home img {
+    height: 30px;
+}
+
+.fligh {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 18px;
+    border-radius: 12px;
+    margin-left: 12px;
+    font-size: 18px;
+}
+
+.fligh a {
+    color: white;
+}
+
+.fligh:hover {
+    background: #BAEBFD;
+}
+
+.fligh:hover a {
+    color: black;
+}
+
+
+.mainsec {
+    height: 100vh;
+    background-image: url("https://wallpaperaccess.com/full/185289.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.center {
+    text-align: center;
+    color: white;
+    text-shadow: 10px 4px 15px black;
+    transition: all 0.6s ease;
+}
+
+.center:hover {
+    border-radius: 20px;
+    color: #6dd5fa;
+    transform: scale(1.2);
+    text-shadow: 4px 4px 5px#0077, -4px -4px 5px#0f2027;
+
+}
+
+.center h1 {
+    font-size: 70px;
+    margin-bottom: 10px;
+    letter-spacing: 6px;
+}
+
+.center p {
+    font-size: 22px;
+    opacity: 0.9;
+}
+
+
+.section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    padding: 80px;
+}
+
+
+
+.booking {
+    width: 320px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: 0.5s;
+}
+
+.booking:hover {
+    transform: translateY(-40px);
+}
+
+.booking h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.booking a {
+    background: white;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+
+.booking a:hover {
+    background: #0077ff;
+    color: white;
+    transform: scale(1.1);
+}
+
+
+
+
+.flight {
+    background: linear-gradient(#6dd5fa, #ffffff);
+    height: 620px;
+}
+
+.plane {
+    position: absolute;
+    left: 100px;
+    width: 600px;
+
+    transition: 2s ease;
+}
+
+.flight:hover .plane {
+    transform: translate(400px, -400px);
+}
+
+
+.flight .txt {
+    position: absolute;
+    left: 1px;
+    top: 270px;
+    font-size: 0.5px;
+    transition: all 2s ease;
+    font-family: cursive;
+    color: #1d8bb3;
+}
+
+
+.flight:hover .txt {
+    transform: translateX(400px);
+    font-size: 100px;
+    font-family: cursive;
+    text-shadow: 5px 5px 2px gray, -5px -5px 2px white;
+}
+
+
+.cruise .txtc {
+    position: absolute;
+    top: 338px;
+    left: 900px;
+    font-family: cursive;
+    color: #7a97ab;
+    transition: all 1.5s ease;
+    font-size: 1px;
+}
+
+
+.cruise:hover .txtc {
+    transform: translateY(-330px);
+    font-size: 90px;
+    text-shadow: 5px 5px 2px #316988, -5px -5px 2px rgb(213, 213, 213);
+}
+
+
+.bus .txtb {
+    position: absolute;
+    top: 250px;
+    left: 570px;
+    font-family: cursive;
+    font-size: 1px;
+    transition: all 2s ease;
+
+}
+
+
+.bus:hover .txtb {
+    transform: translateX(-380px);
+    font-size: 90px;
+    text-shadow: 5px 5px 2px #316988, -5px -5px 2px rgb(213, 213, 213);
+}
+
+
+.mainsec .plane1 {
+    width: 400px;
+    position: absolute;
+    margin: 0px;
+
+    margin-left: 0px;
+    top: 700px;
+    left: 10px;
+    transition: all 3s ease;
+}
+
+.mainsec:hover .plane1 {
+    transform: translate(1100px, -550px);
+}
+
+
+.cruise {
+    background: linear-gradient(#0f2027, #2c5364);
+    height: 620px;
+    color: white;
+}
+
+.ship {
+    position: absolute;
+    left: 120px;
+    width: 300px;
+    transition: 1.2s ease;
+}
+
+.cruise:hover .ship {
+    transform: scale(1.8);
+}
+
+
+.bus {
+    background: linear-gradient(#f9431e, #f3834f);
+    flex-direction: column;
+    justify-content: center;
+    height: 620px;
+}
+
+.busimg {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    width: 400px;
+    transition: 2s ease;
+}
+
+.bus:hover .busimg {
+    transform: translateX(1000px);
+}
+
+
+.aboutus {
+    height: 100vh;
+    background-image: url("https://wallpapers.com/images/hd/airplane-window-travel-city-night-umo1k9cfhlcgwmxn.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.au {
+    max-width: 900px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    color: white;
+    border-radius: 20px;
+    line-height: 1.6;
+    transition: 0.4s;
+}
+
+.au:hover {
+    transform: scale(1.1);
+}
+
+
+.form-content {
+    padding: 50px;
+    background-color: rgb(239, 236, 236);
+
+    margin-left: 35%;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid rgb(244, 209, 166);
+    border-radius: 4px;
+}
+
+#submitButton {
+    display: inline-block;
+    width: 30%;
+    background-color: rgb(6, 6, 7);
+    color: rgb(251, 249, 246);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.fdbk {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding-top: 70px;
+}
+
+.outerform {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.form-content {
+    width: 420px;
+    padding: 35px;
+    padding-right: 55px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 28px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    color: white;
+    transition: 0.4s ease;
+}
+
+.form-content:hover {
+    transform: translateY(-20px);
+}
+
+
+.pone {
+    position: absolute;
+    width: 1px;
+    transition: all 1.6s ease;
+
+}
+
+.fdbk:hover .pone {
+    transform: translate(-370px, -310px);
+    width: 250px;
+}
+
+
+.ptwo {
+    position: absolute;
+    width: 1px;
+    transition: all 1.6s ease;
+
+}
+
+.fdbk:hover .ptwo {
+    width: 250px;
+    transform: translate(430px, -300px);
+}
+
+
+.cone {
+    position: absolute;
+    width: 1px;
+    transition: all 1.6s ease;
+
+}
+
+.fdbk:hover .cone {
+    width: 360px;
+    transform: translateX(-405px);
+}
+
+
+.bone {
+    position: absolute;
+    width: 1px;
+    transition: all 1.6s ease;
+
+}
+
+.fdbk:hover .bone {
+    width: 300px;
+    transform: translateX(420px);
+}
+
+.home {
+    transition: all 0.3s ease;
+}
+
+.home:hover {
+    transform: scale(1.1);
+}
+
+
+
+.fligh {
+    transition: all 0.3s ease;
+}
+
+.fligh:hover {
+    transform: scale(1.1);
+}
+
+
+
+@media (max-width:1024px) {
+
+    .section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        height: auto;
+    }
+
+    .booking {
+        width: 80%;
+        max-width: 400px;
+    }
+
+    .center h1 {
+        font-size: 50px;
+    }
+
+    .center p {
+        font-size: 18px;
+    }
+
+    .plane {
+        width: 350px;
+        left: 20px;
+    }
+
+    .ship {
+        width: 220px;
+        left: 30px;
+    }
+
+    .busimg {
+        width: 250px;
+        left: 10px;
+    }
+
+    .flight .txt {
+        left: 20px;
+        top: 200px;
+    }
+
+    .cruise .txtc {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 250px;
+    }
+
+    .bus .txtb {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 200px;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+
+    .topbar .hi {
+        margin: 10px auto;
+        font-size: 24px;
+    }
+
+    .fligh {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+
+    .form-content {
+        width: 90%;
+        margin: auto;
+    }
+
+    .flight .txt,
+    .cruise .txtc,
+    .bus .txtb {
+        display: none;
+    }
+
+}
+
+
+@media (max-width:768px) {
+
+    .flight .txt,
+    .cruise .txtc,
+    .bus .txtb {
+        display: none;
+    }
+
+
+    .center h1 {
+        font-size: 36px;
+        letter-spacing: 2px;
+    }
+
+    .center p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 30px 15px;
+    }
+
+    .booking {
+        width: 95%;
+    }
+
+    .plane {
+        position: relative;
+        width: 220px;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    .ship {
+        position: relative;
+        width: 180px;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    .busimg {
+        position: relative;
+        width: 200px;
+        left: 0;
+        bottom: 0;
+        margin-bottom: 20px;
+    }
+
+    .flight .txt,
+    .cruise .txtc,
+    .bus .txtb {
+        position: relative;
+        font-size: 32px;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin-bottom: 20px;
+    }
+
+    .mainsec .plane1 {
+        width: 180px;
+        top: auto;
+        left: auto;
+        position: relative;
+        margin-bottom: 20px;
+    }
+
+    .topbar {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .topbar .hi {
+        font-size: 20px;
+        margin: 10px 0;
+    }
+
+    .fligh {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+    .pone,
+    .ptwo,
+    .cone,
+    .bone {
+        display: none;
+    }
+
+    .form-content {
+        width: 95%;
+        padding: 25px;
+    }
+
+    .au {
+        width: 90%;
+        padding: 25px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="topbar">
+
+        <div class="home">
+            <a href="#home">
+                <img src="https://cdn-icons-png.flaticon.com/128/1946/1946436.png">
+            </a>
+        </div>
+
+        <div class="fligh"><a href="#flight">FLIGHT</a></div>
+        <div class="fligh"><a href="#cruise">CRUISE</a></div>
+        <div class="fligh"><a href="#bus">BUS</a></div>
+
+        <h1 class="hi">Travel Services</h1>
+         <div class="fligh"><a href="#feedback">FEEDBACK</a></div>
+
+        <div class="fligh"><a href="#aboutus">ABOUT</a></div>
+
+    </div>
+
+
+
+    <section class="mainsec" id="home">
+<div class="fxi">
+            <img src="plane.png" class="plane1">
+        </div>
+        <div class="center">
+            <h1>Explore The World</h1>
+            <p>Your gateway to flights cruises and bus travel</p>
+        </div>
+        
+
+    </section>
+
+
+
+    <section class="flight section" id="flight">
+
+        <div class="fx">
+            <img src="plane.png" class="plane">
+        </div>
+         <div class="fx">
+            <h1 class="txt">Flights :</h1>
+        </div>
+
+        <div class="booking">
+
+            <h2>Book Flight Tickets</h2>
+
+            <a href="https://www.makemytrip.com">MakeMyTrip</a>
+            <a href="https://www.goibibo.com">GoIbibo</a>
+            <a href="https://www.skyscanner.com">SkyScanner</a>
+            <a href="https://www.cleartrip.com">ClearTrip</a>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="cruise section" id="cruise">
+
+        <div class="fx">
+            <img src="ship.png" class="ship">
+        </div>
+           <div class="fxc">
+            <h1 class="txtc">Cruise :</h1>
+        </div>
+        <div class="booking">
+
+            <h2>Book Cruise Tickets</h2>
+
+            <a href="https://www.royalcaribbean.com/cruises?search=departurePort%3ASIN%7Cship%3AQN&icid=hero_intl&promo=intl-sngpapac-900-is-327-mar-2026&country=IND">Royal Caribbean</a>
+            <a href="https://www.msccruises.com/int">MSC Cruises</a>
+            <a href="https://www.ncl.com/in/en/?CID=PS_CME_NA_BRA_GOO_NA_NA_BRANDNCL_MAS_NA_IND&gclsrc=aw.ds&gad_source=1&gad_campaignid=19148803385&gbraid=0AAAAAotL3FZvo4RFW5M-wWtMmoOe8Lb9a&gclid=CjwKCAjw-J3OBhBuEiwAwqZ_h6eShDVdiIX7mfsPFIu2YK2yvswjzxNbK-SZBfGLefVYATad8XFv7BoCeVQQAvD_BwE">Norwegian Cruise</a>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="bus section" id="bus">
+
+        <img src="bus.png" class="busimg">
+        <div class="fxb">
+            <h1 class="txtb">Bus :</h1>
+        </div>
+
+        <div class="booking">
+
+            <h2>Book Bus Tickets</h2>
+
+            <a href="https://www.redbus.in">RedBus</a>
+            <a href="https://www.abhibus.com">AbhiBus</a>
+            <a href="https://www.makemytrip.com/bus-tickets/">MakeMyTrip Bus</a>
+
+        </div>
+
+    </section>
+
+
+<section class="fdbk" id="feedback">
+
+
+    <img src="secondplane1.png" alt="p1" class="pone">
+
+
+    <img src="secondplane2.png" alt="p2" class="ptwo">
+
+
+    <img src="secondcruise1.png" alt="c1" class="cone">
+
+
+
+     <img src="secondbus.png" alt="b2" class="bone">
+
+
+    <div class="outerform"> 
+   <div class="form-content">
+   <h1><center>Feedback</center></h1>
+   <form id="feedbackform">
+   <label for="name">Name:</label>
+   <input type="text" id="name" placeholder="Enter  name" required><br>
+   <label for="email">Email:</label>
+   <input type="email" id="email" placeholder="abc@gmail.com" required><br>
+   <label for="mobile">Mobile Number:</label>
+   <input type="tel" id="mobile" placeholder="xxxxx-xxxxx" required><br><br>
+   <label for="feedback">Feedback:</label>
+   <textarea id="address" placeholder="Enter Feedback" required></textarea><br><br>
+   <label>Website Experience:</label>
+   <input type="radio" name="department" value="IT" required> *****
+   <input type="radio" name="department" value="CS" required> ****
+   <input type="radio" name="department" value="EE" required> ***
+   <input type="radio" name="department" value="ME" required> **
+   <input type="radio" name="department" value="ME" required> *<br><br>
+   <button type="button" id="submitButton" onclick="alert('Form Submitted Successfully.....');">Submit</button>
+   </form>
+    </div>
+    </div>     
+
+   
+  
+
+</section>
+
+
+
+
+    <section class="aboutus" id="aboutus">
+
+        <div class="au">
+
+            <h2>About Us</h2>
+
+            <p>
+                Our platform provides a centralized gateway for travelers who want to explore different transportation
+                booking options in one place. Instead of searching across multiple websites users can quickly access
+                trusted ticket providers for flights cruises and bus travel.
+            </p>
+
+            <p>
+                Each section of the website represents a different mode of transportation and includes visual elements
+                and subtle animations to create a more engaging browsing experience.
+            </p>
+
+            <p>
+                Whether you are planning a quick trip a long distance journey or a relaxing cruise this platform
+                simplifies the process of discovering reliable booking services and helps travelers save time while
+                planning their journeys.
+            </p>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
